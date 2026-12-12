@@ -10,8 +10,6 @@ Una vez en el juego, como usuario te puedes registrar con un nick, comprar JOY, 
 
 JoyfeToken es la moneda del juego, con la que se pueden comprar ítems y realizar transacciones entre usuarios.
 
-[ESCRIBE AQUÍ, CON TUS PALABRAS, QUIÉN ES EL ÚNICO QUE PUEDE CREAR JOY Y POR QUÉ EL OWNER NO PUEDE]
-
 ### JoyfeWhitelist
 
 JoyfeWhitelist básicamente admite jugadores o banea del juego a determinados usuarios. Cada dirección tiene tres estados (un enum): SinRegistrar, cuando no tiene nada asignado; Permitida; o Baneada.
